@@ -44,3 +44,10 @@ CIS_CPD_bdpm_columns = [
     "cis_code",
     "condition_d_prescription"  # Prescription conditions
 ]
+
+SOURCES = {
+    "CIS_bdpm.txt": "https://data-eng-interviews.s3.eu-west-3.amazonaws.com/CIS_bdpm.txt",
+    "CIS_CIP_bdpm.parquet": "https://data-eng-interviews.s3.eu-west-3.amazonaws.com/CIS_CIP_bdpm.parquet",
+    "CIS_COMPO_bdpm.csv": "https://data-eng-interviews.s3.eu-west-3.amazonaws.com/CIS_COMPO_bdpm.csv",
+    "CIS_CPD_bdpm.txt": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CPD_bdpm.txt"
+}
