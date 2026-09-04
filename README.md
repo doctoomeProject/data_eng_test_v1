@@ -57,7 +57,7 @@ At the end of the interview, you’ll be asked to:
 
 - Columns with allowed null values: [cip7_code, cip13_code, dosage, condition_d_prescription] (the remaining columns should not contains null values)
 - Ensure correct column formats: [int, float, object]
-- The final table should contain only the columns: [`cis_code`, `denomination_du_medicament`, `form_pharmaceutique`, `cip7_code`, `titulaire`, `survaillance_reinforce`, `cip13_code`, `pharma_element`, `code_de_substance`, `nom_de_substance`, `dosage`, `condition_d_prescription`]
+- The final table should contain only the columns: [`cis_code`, `denomination_du_medicament`, `form_pharmaceutique`, `cip7_code`, `titulaire`, `survaillance_reinforce`, `cip13_code`, `pharma_element`, `code_de_substance`, `nom_de_substance`, `dosage`, `condition_d_prescription`, `statut_bdm`]
 
 ### Data Linkage Chart
 
@@ -148,7 +148,7 @@ Expliquer votre code
 
 - Vérifier le format correct des colonnes : [int, float, object]
 
-- Le tableau final doit contenir uniquement les colonnes : [`cis_code`, `denomination_du_medicament`, `form_pharmaceutique`, `cip7_code`, `titulaire`, `survaillance_reinforce`, `cip13_code`, `pharma_element`, `code_de_substance`, `nom_de_substance`, `dosage`, `condition_d_prescription`]
+- Le tableau final doit contenir uniquement les colonnes : [`cis_code`, `denomination_du_medicament`, `form_pharmaceutique`, `cip7_code`, `titulaire`, `survaillance_reinforce`, `cip13_code`, `pharma_element`, `code_de_substance`, `nom_de_substance`, `dosage`, `condition_d_prescription`, `statut_bdm`]
 
 
 
